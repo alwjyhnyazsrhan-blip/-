@@ -1,0 +1,35 @@
+{
+  "id": "/",
+  "name": "ملوك الأعماق",
+  "short_name": "ملوك الأعماق",
+  "description": "ملوك الأعماق — لعبة استراتيجية بحرية عربية لبناء الأساطيل، صيد الأسماك النادرة، وخوض المعارك والتحالفات أونلاين.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#0b1329",
+  "theme_color": "#0b1329",
+  "categories": ["games", "strategy"],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
